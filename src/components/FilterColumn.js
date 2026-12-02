@@ -334,7 +334,6 @@ const FilterColumn = (props) => {
       return (
          <Popup
             on="click"
-            pinned
             content={
                <div className="FilterColumnCurrency">
                   <div className="FilterColumnCurrencyGroup">
