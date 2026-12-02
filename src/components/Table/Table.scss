@@ -1645,7 +1645,7 @@ input.InputField {
   grid-row-gap: .1rem;
   max-height: 7rem;
   height: 60%;
-  overflow-y: scroll;
+  overflow-y: auto;
 }
 
 .PointerCell {

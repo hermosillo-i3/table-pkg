@@ -1,6 +1,12 @@
 # FIVEBIM-TABLE.
 This file is used to explain in detail changes made to the Table.
 
+## V 1.18.34
+Date: December 2, 2026
+* [FIX]
+  * Let the date column filter popup flip when it would overflow the viewport
+  * Show the filter option list scrollbar only when the list overflows
+
 ## V 1.18.33
 Date: October 14, 2026
 * [FIX]
