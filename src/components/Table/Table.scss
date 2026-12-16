@@ -1523,6 +1523,10 @@ input.InputField {
 
 /* Scroll lives here so header + body tables move together; if only .the-table scrolls, the whole header stays fixed. */
 .the-table-horizontal-scroll {
+  /* Own stacking context: the internal z-indexes (sticky header = 100, frozen cells = 3 + index)
+     stay inside the table and never paint over dropdowns/menus that live outside of it. */
+  position: relative;
+  z-index: 0;
   flex: 1 1 auto;
   min-height: 0;
   overflow: auto;
