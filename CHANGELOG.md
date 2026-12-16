@@ -1,6 +1,15 @@
 # FIVEBIM-TABLE.
 This file is used to explain in detail changes made to the Table.
 
+## V 1.18.35
+Date: December 15, 2026
+* [FIX]
+  * Prevent the table header from overlapping external dropdowns
+* [NEW]
+  * Allow to publish beta versions of the package
+* [UPDATE]
+  * fixHeaderToTopOfTable is now true by default
+
 ## V 1.18.34
 Date: December 2, 2026
 * [FIX]
