@@ -10,6 +10,7 @@ import {
     NoRowsCard as NoRowsCardComponent,
     Settings as SettingsComponent,
     Toolbar as ToolbarComponent,
+    TableLegend as TableLegendComponent,
     Utils as UtilsComponent,
     DragDropContext as DragDropContextComponent,
     useTableInfiniteScroll as useTableInfiniteScrollHook,
@@ -27,6 +28,7 @@ export const InputField = InputFieldComponent;
 export const NoRowsCard = NoRowsCardComponent;
 export const Settings = SettingsComponent;
 export const Toolbar = ToolbarComponent;
+export const TableLegend = TableLegendComponent;
 export const Utils = UtilsComponent;
 export const DragDropContext = DragDropContextComponent;
 export const useTableInfiniteScroll = useTableInfiniteScrollHook;
