@@ -4,7 +4,7 @@ This file is used to explain in detail changes made to the Table.
 ## V 1.18.36
 Date: December 17, 2026
 * [NEW]
-  * Render an optional legend under the table from a list of labels and row color clases
+  * Render an optional legend under the table from a list of labels and row color classes
 
 ## V 1.18.35
 Date: December 15, 2026
