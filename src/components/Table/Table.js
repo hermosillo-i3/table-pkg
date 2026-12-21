@@ -12,6 +12,7 @@ import DropZone from "../DropZone";
 import FilterColumn from "../FilterColumn";
 import ContextMenu from "../ContextMenu/ContextMenu";
 import PasteErrorModal from "../PasteErrorModal";
+import TableLegend from "../TableLegend";
 import { isEqual, pad, isNumber, removeSpecialCharacters, getAllChildren, getAllParents } from "../../utils/Utils";
 import { getClipboardTextFromExcel, hasOwnProperty, replaceAll, KEY_CODES, calculateGranTotal, fixRowsFromClipboard } from "../../utils/index";
 import { applyFilter } from '../../utils/index';
@@ -1795,6 +1796,7 @@ class Table extends React.Component {
          isLoading,
          isLoadingMore,
          bottomToolbar,
+         legends,
          noRowsMessage,
          selected_rows = [],
          actions = [],
@@ -2148,6 +2150,8 @@ class Table extends React.Component {
                   }
                   {loadingMoreToolbar}
 
+                  <TableLegend items={legends} />
+
                   <Settings
                      profile={profileSelected}
                      isOpen={this.state.is_setting_open}
@@ -2324,6 +2328,12 @@ Table.propTypes = {
    onDeleteProfile: PropTypes.func,
 
    bottomToolbar: PropTypes.any,
+   legends: PropTypes.arrayOf(PropTypes.shape({
+      label: PropTypes.string.isRequired,
+      className: PropTypes.string,
+      icon: PropTypes.string,
+      iconColor: PropTypes.string,
+   })),
    isExpandRowsButtonActive: PropTypes.bool,
    isCollapseRowsButtonActive: PropTypes.bool,
    isExpandByDefault: PropTypes.bool,
