@@ -1789,6 +1789,57 @@ input.InputField {
       padding-left: 3.2rem;
     }
   }
+
+  .Table-Row--depth-6 {
+
+    .Table-Column-Expanded,
+    .Table-Column-Contracted {
+      margin-left: 1.7rem;
+    }
+
+    .flex.expand-column .value:only-child {
+      padding-left: 0rem;
+    }
+
+    /* Solo aplicar indentación cuando la celda esté activa */
+    .flex.expand-column.cell-active .value:only-child {
+      padding-left: 3.5rem;
+    }
+  }
+
+  .Table-Row--depth-7 {
+
+    .Table-Column-Expanded,
+    .Table-Column-Contracted {
+      margin-left: 1.9rem;
+    }
+
+    .flex.expand-column .value:only-child {
+      padding-left: 0rem;
+    }
+
+    /* Solo aplicar indentación cuando la celda esté activa */
+    .flex.expand-column.cell-active .value:only-child {
+      padding-left: 3.8rem;
+    }
+  }
+
+  .Table-Row--depth-8 {
+
+    .Table-Column-Expanded,
+    .Table-Column-Contracted {
+      margin-left: 2.1rem;
+    }
+
+    .flex.expand-column .value:only-child {
+      padding-left: 0rem;
+    }
+
+    /* Solo aplicar indentación cuando la celda esté activa */
+    .flex.expand-column.cell-active .value:only-child {
+      padding-left: 4.1rem;
+    }
+  }
 }
 
 .fake-drag {
