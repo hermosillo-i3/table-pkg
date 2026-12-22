@@ -1,6 +1,11 @@
 # FIVEBIM-TABLE.
 This file is used to explain in detail changes made to the Table.
 
+## V 1.18.37
+Date: December 22, 2026
+* [FIX]
+  * Keep expanding the tree indent on depths 6, 7 and 8
+
 ## V 1.18.36
 Date: December 17, 2026
 * [NEW]
