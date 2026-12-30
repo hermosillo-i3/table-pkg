@@ -5,8 +5,6 @@ image: node:latest
 cache: &global_cache
   paths:
     - node_modules/
-    - public/
-    
 
 before_script:  
   - apt-get update
@@ -14,8 +12,6 @@ before_script:
 
 stages:
   - install-main
-  - install-pages
-  - pages
   - deploy
 
 before_script:  
@@ -31,29 +27,6 @@ install-main:
     - npm install --no-progress  --legacy-peer-deps --omit=dev --ignore-scripts
   only:
     - main
-
-install-pages:
-  stage: install-pages
-  cache:
-    # inherit all global cache settings
-    <<: *global_cache
-  script:
-    - npm install --no-progress  --legacy-peer-deps --ignore-scripts
-  only:
-    - gitlab-pages
-
-pages:
-  stage: pages
-  cache:
-    # inherit all global cache settings
-    <<: *global_cache
-  script:
-    - npm run build-storybook
-  artifacts:
-    paths:
-      - public
-  only:
-    - gitlab-pages
 
 deploy:
   stage: deploy
