@@ -1,6 +1,12 @@
 # FIVEBIM-TABLE.
 This file is used to explain in detail changes made to the Table.
 
+## V 2.0.0
+Date: December 29, 2026
+* [UPDATE]
+  * Removed storybook and all related dependencies
+  * Removed gitlab references
+
 ## V 1.18.37
 Date: December 22, 2026
 * [FIX]

@@ -16,14 +16,6 @@ A partir de ahora, se pueden realizar cambios en los componentes de la carpeta s
 
 Para cablear el Table con carga al llegar al final (hook, props opt-in, cursor en servidor y sort), ver [docs/infinite-scroll-table.md](docs/infinite-scroll-table.md).
 
-## Storybook
-
-Este componente cuenta con una página en storybook para mostrar casos de uso.
-
-URL: https://hermosillo-i3.github.io/table-pkg
-
-Pará más información revisa esta documentación: https://www.evernote.com/shard/s683/sh/d6971c8b-a9cf-112f-7333-97805c1cb8b6/VU7FSmRXOu4qyu40JPc6yGBerNIFGEGf27SMIMB5ticOkTTH_WfEvrXUXg
-
 ## Publicar versión beta
 
 Para publicar una versión beta, se debe ejecutar el siguiente comando:
